@@ -1,0 +1,31 @@
+
+# Backend framework
+fastapi
+uvicorn[standard]
+
+# Data validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database
+sqlalchemy
+
+# Authentication and security
+pwdlib[argon2]
+pyjwt
+
+# AI and Agent Framework
+langchain
+langgraph
+langchain-google-genai
+langchain-groq
+
+# RAG and vector database
+chromadb
+rank-bm25
+
+# Testing and code quality
+pytest
+httpx
+ruff

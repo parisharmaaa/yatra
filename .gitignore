@@ -1,0 +1,20 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep the sample configuration
+!.env.sample
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database
+*.db
+
+# IDE files
+.vscode/
